@@ -1,0 +1,6 @@
+{
+  "name": "Sptites & Stuff",
+  "description": "Sprite sheet cutter, file converter, grid snapping, batch processing, background remover, GIF animator, and AI sprite generator with PNG export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

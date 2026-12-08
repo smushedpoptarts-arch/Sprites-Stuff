@@ -1,0 +1,9 @@
+[Desktop Entry]
+Name=Sptites & Stuff
+Comment=Sprite Sheet Cutter, File Converter and Grid Snapping Tool
+Exec=bash -c "$(dirname %k)/run_linux_mint.sh"
+Icon=applications-graphics
+Terminal=false
+Type=Application
+Categories=Graphics;2DGraphics;RasterGraphics;Development;
+Keywords=sprite;sheet;cutter;png;grid;pixel;gif;
